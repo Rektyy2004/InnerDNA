@@ -1,43 +1,40 @@
 const banks=[[["I feel energised after meeting new people.", "认识新朋友后，我感到充满活力。"], ["I recharge by spending time alone.", "独处能让我恢复精力。"], ["I often start conversations at gatherings.", "聚会时我常主动开启话题。"], ["I like to think privately before sharing an idea.", "分享想法前，我喜欢先独自思考。"], ["I look forward to activities with a group.", "我期待参加集体活动。"], ["I prefer a quiet evening after a busy day.", "忙碌一天后，我喜欢安静地过夜晚。"], ["Talking with others helps me develop ideas.", "与人交谈有助于我拓展思路。"], ["I enjoy working on my own for long stretches.", "我喜欢长时间独立做事。"], ["I seek out company during breaks.", "休息时我会主动找人作伴。"], ["I choose small gatherings over crowded events.", "比起热闹的活动，我更喜欢小聚。"], ["I enjoy introducing people to each other.", "我喜欢介绍朋友们互相认识。"], ["I like time to myself between social events.", "两次社交活动之间，我喜欢留些独处时间。"], ["I enjoy imagining how things could be different.", "我喜欢想象事物可能有的不同样子。"], ["I learn best from practical examples.", "实际例子最能帮助我学习。"], ["I notice connections between unrelated ideas.", "我会留意看似无关的想法之间的联系。"], ["When describing a place I focus on visible details.", "描述一个地方时，我注重看得见的细节。"], ["I like exploring hypothetical situations.", "我喜欢探讨假设的情境。"], ["I prefer instructions that show each action.", "我喜欢列明每个操作步骤的说明。"], ["I often imagine alternative endings to stories.", "我常想象故事的其他结局。"], ["I trust what I can observe directly.", "我信赖自己直接观察到的事物。"], ["I enjoy using metaphors to explain ideas.", "我喜欢用比喻解释想法。"], ["I start a project by examining existing examples.", "开始项目时，我会先研究已有案例。"], ["I enjoy finding a broad theme across events.", "我喜欢寻找不同事件的共同主题。"], ["I remember specific details from conversations.", "我记得谈话中的具体细节。"], ["I compare options using consistent criteria.", "我用统一的标准比较不同选择。"], ["I give personal values priority when choosing a goal.", "选择目标时，我优先考虑个人价值观。"], ["I look for inconsistencies in an argument.", "我会寻找论证中的矛盾之处。"], ["I first consider how a decision will affect others’ feelings.", "做决定时，我先考虑它对他人感受的影响。"], ["I rank alternatives by measurable outcomes.", "我依据可衡量的结果排列选项。"], ["I choose projects that feel personally meaningful.", "我选择对自己有意义的项目。"], ["I prefer applying the same rule across similar cases.", "我倾向于对类似情况采用同一规则。"], ["I adapt decisions to individual circumstances.", "我会根据个人处境调整决定。"], ["I like seeing evidence for a recommendation.", "我喜欢了解建议背后的证据。"], ["I pay close attention to what matters to each person.", "我很关注每个人在意的事。"], ["I break difficult choices into smaller comparisons.", "我把困难的选择拆分成多个小的比较。"], ["I consider the effect on relationships when resolving disagreements.", "处理分歧时，我会考虑对关系的影响。"], ["I set milestones before starting a large task.", "开始大任务前，我会设定阶段目标。"], ["I like keeping weekend plans open.", "我喜欢让周末的安排保持灵活。"], ["I find a written schedule helpful.", "书面日程表对我很有帮助。"], ["I prefer choosing my next task as I go.", "我喜欢边做边决定下一项任务。"], ["I make travel arrangements well in advance.", "我会提前很久安排旅行。"], ["I enjoy changing direction when a new opportunity appears.", "遇到新机会时，我乐于改变方向。"], ["I plan the order of my errands before going out.", "出门办事前，我会排好顺序。"], ["I like leaving room for last-minute invitations.", "我喜欢留出时间接受临时邀约。"], ["I enjoy checking completed tasks off a list.", "我喜欢在清单上勾掉已完成的任务。"], ["I am comfortable starting without a detailed plan.", "没有详细计划时，我也能自在地开始行动。"], ["I choose deadlines for personal projects.", "我会为个人项目设定截止日期。"], ["I like adjusting my routine from day to day.", "我喜欢每天灵活调整作息。"]], [], [["I enjoy making plans for my weekend in advance.", "我喜欢提前安排周末的活动。"], ["I enjoy deciding what to do as the day unfolds.", "我喜欢根据当天的情况决定要做什么。"], ["I prefer having an established daily routine.", "我更喜欢有固定的日常安排。"], ["I like leaving some of my free time unplanned.", "我喜欢留下一些没有提前安排的空闲时间。"], ["I enjoy organising activities before starting them.", "我喜欢在开始活动之前做好安排。"], ["Unexpected changes to leisure plans can be enjoyable.", "休闲计划中的意外变化也能带来乐趣。"], ["I enjoy returning to places I already know well.", "我喜欢再次前往自己熟悉的地方。"], ["I enjoy trying unfamiliar food.", "我喜欢尝试没吃过的食物。"], ["I often revisit my favourite films or books.", "我经常重温自己喜欢的电影或书籍。"], ["I enjoy discovering new hobbies.", "我喜欢探索新的兴趣爱好。"], ["I enjoy choosing activities that have brought me satisfaction before.", "我喜欢选择过去曾让我感到愉快的活动。"], ["I like exploring unfamiliar styles of entertainment.", "我喜欢尝试不熟悉的娱乐方式。"], ["I enjoy taking my time over leisure activities.", "我喜欢慢慢享受休闲活动。"], ["I enjoy activities with a fast-moving pace.", "我喜欢节奏较快的活动。"], ["I prefer an unhurried morning when I have free time.", "有空时，我更喜欢从容地度过早晨。"], ["I enjoy fitting several enjoyable activities into one afternoon.", "我喜欢在一个下午安排几项有趣的活动。"], ["I enjoy spending a long time on one relaxing activity.", "我喜欢花较长时间享受一项放松的活动。"], ["I enjoy switching between different leisure activities.", "我喜欢在不同的休闲活动之间切换。"], ["I enjoy comparing options before making a small purchase.", "购买小物品前，我喜欢比较不同选项。"], ["I enjoy choosing a new activity based on my first impression.", "我喜欢根据第一印象选择新活动。"], ["I prefer thinking about different approaches before starting a hobby project.", "开始兴趣项目之前，我更喜欢先考虑不同的方法。"], ["I enjoy learning through immediate experimentation.", "我喜欢通过直接尝试来学习。"], ["I prefer taking time to choose between leisure activities.", "在休闲活动之间做选择时，我更喜欢慢慢考虑。"], ["When starting a casual creative activity, I enjoy seeing what happens without much preparation.", "开始轻松的创作活动时，我喜欢不做太多准备，直接尝试。"]]]
-function ask(i,j){
- progress[i]=j
- if(j===sizes[i])return review(i)
- const [question,...choices]=words(i,j)
- show(question,(i===1&&j<2?lookup(j):'')+'<div class="'+(i===1&&j<2?'signs':'scale')+'">'+choices.map((choice,k)=>'<button class="choice" aria-pressed="'+(responses[i][j]===k)+'" onclick="pick('+i+','+j+','+k+')"><span>'+(i===1&&j<2?glyph[k]:k+1)+'</span>'+choice+'</button>').join('')+'</div><div class="row controls"><button onclick="'+(j?'ask('+i+','+(j-1)+')':'modal.close()')+'">← '+(j?t('Back','上一步'):t('Close','关闭'))+'</button><button onclick="modal.close()">'+t('Pause','暂停')+'</button></div>')
- decorate(i,j)
-}
-function decorate(i,j){
- modal.classList.add('quiz')
- $('panel').innerHTML='<aside style="background:'+['#eee6fc','#ffeadc','#dff2e9'][i]+'"><svg aria-hidden="true" viewBox="0 0 300 150">'+art[i]+'</svg><b>'+names()[i]+'</b><small>'+t('Question ','第 ')+Math.min(j+1,sizes[i])+' / '+sizes[i]+t('',' 题')+'</small><progress max="'+sizes[i]+'" value="'+Math.min(j+1,sizes[i])+'"></progress></aside><article>'+$('panel').innerHTML+'</article>'
- $('title').focus({preventScroll:true})
-}
-function pick(i,j,k){responses[i][j]=k;ask(i,responses[i].length===sizes[i]?sizes[i]:j+1)}
-function recap(i,edit=false){
- if(responses[i].length!==sizes[i])return ''
- return responses[i].map((k,j)=>'<div class="answer"><small>'+words(i,j)[0]+'</small><strong>'+words(i,j)[k+1]+'</strong>'+(edit?'<button onclick="ask('+i+','+j+')" aria-label="'+t('Edit answer ','修改回答 ')+(j+1)+'">'+t('Edit','修改')+'</button>':'')+'</div>').join('')
-}
-function review(i){
- show(t('Review your answers','检查回答'),recap(i,true)+'<button class="cta" onclick="finish('+i+')">'+t('Continue','继续')+' →</button>')
- decorate(i,sizes[i])
-}
-function summary(i){
- return recap(i)?'<details><summary>'+t('Your answers','你的回答')+'</summary>'+recap(i)+'</details>':''
-}
 const responses=[[],[],[]],sizes=[48,3,24],glyph=Array.from('♈♉♊♋♌♍♎♏♐♑♒♓')
 const signs=()=>t('Aries Taurus Gemini Cancer Leo Virgo Libra Scorpio Sagittarius Capricorn Aquarius Pisces','白羊座 金牛座 双子座 巨蟹座 狮子座 处女座 天秤座 天蝎座 射手座 摩羯座 水瓶座 双鱼座').split(' ')
 function words(i,j){
  if(i===1)return [t(['Your sign','Their sign','What kind of connection?'],['你的星座','对方的星座','你们的关系是？'])[j],...(j<2?signs():t(['Romantic','Friendship','General'],['恋爱','友谊','一般关系']))]
  return [banks[i][j][zh?1:0],...t(['Strongly disagree','Disagree','Neutral','Agree','Strongly agree'],['非常不同意','不同意','中立','同意','非常同意'])]
 }
-function lookup(j){return '<details><summary>'+t('Find a sign by month and day','按月日查询星座')+'</summary><p class="note">'+t('Approximate dates only. Confirm the sign below. Dates stay on this device.','日期仅供参考。请在下方确认星座。日期仅在本机使用。')+'</p><div class="date"><select id="mon" aria-label="'+t('Month','月')+'" onchange="suggest()">'+Array.from({length:12},(_,k)=>'<option value="'+k+'">'+(k+1)+t(' month',' 月')+'</option>').join('')+'</select><input aria-label="'+t('Day','日')+'" id="day" type="number" min="1" max="31" placeholder="'+t('Day','日')+'" oninput="suggest()"><output id="suggestion"></output></div></details>'}
 function signAt(m,d){return Number.isInteger(m)&&m>=0&&m<12&&Number.isInteger(d)&&d>0&&d<=[31,29,31,30,31,30,31,31,30,31,30,31][m]?(m+9+Number(d>=[20,19,21,20,21,21,23,23,23,23,22,22][m]))%12:-1}
-function suggest(){let n=signAt(+$('mon').value,+$('day').value);$('suggestion').textContent=signs()[n]||t('Check day','请检查日期')}
-function description(i){return t(['48 statements · 10 pages','Two signs · 8 pages','24 statements · 6 pages'],['48 道题 · 10 页','两个星座 · 8 页','24 道题 · 6 页'])[i]}
-function gate(i){if(seen.has(i))return report(i);show(names()[i],'<p>'+description(i)+' · '+t('Draft for adults 18+. Use fictional inputs. For reflection and entertainment only.','仅限年满18岁的成人体验。请使用虚构信息。仅供反思和娱乐。')+'</p><p>'+t('One-time example price ','一次性示例价格 ')+cost(i)+t(' · Free demo',' · 免费演示')+'</p>'+btn(t('I’m 18 or older · Continue','我已满18岁 · 继续'),'start('+i+')'))}
-function readReport(i,r,sample){
+const registry={
+ RILP:'Architect|建筑师',RILF:'Inventor|发明家',SILP:'Director|指导者',SILF:'Innovator|创新者',
+ RIVP:'Visionary|远见者',RIVF:'Dreamer|梦想家',SIVP:'Mentor|导师',SIVF:'Inspirer|启发者',
+ RCLP:'Analyst|分析者',RCVP:'Guardian|守护者',SCLP:'Organiser|组织者',SCVP:'Supporter|支持者',
+ RCLF:'Craftsman|工匠',RCVF:'Artist|艺术家',SCLF:'Adventurer|冒险家',SCVF:'Entertainer|表演者'}
+function valid(i,x){
+ return Array.isArray(x)&&x.length===[48,3,24][i]&&x.every((v,j)=>Number.isInteger(v)&&(i===1?v>=0&&v<(j<2?12:3):v>=1&&v<=5))
+}
+function score(i,x){
+ if(!valid(i,x))throw Error('Invalid input')
+ if(i===1){
+ const [a,b,context]=x,d=Math.min(Math.abs(a-b),12-Math.abs(a-b))
+ const e=[[90,55,95,50],[55,90,60,95],[95,60,90,55],[50,95,55,90]][a%4][b%4]
+ const m=[[65,85,85],[85,65,80],[85,80,75]][a%3][b%3]
+ return {a,b,context,d,pair:[a,b].sort((a,b)=>a-b).join('-'),index:Math.round((50*e+35*[85,65,90,50,95,55,70][d]+15*m)/100)}
+ }
+ const n=x.length/4
+ const dims=Array.from({length:4},(_,j)=>(x.slice(j*n,j*n+n).reduce((s,v,k)=>s+(k%2?6-v:v),0)-n)*100/(4*n))
+ if(i===2){
+ const age=Math.round(20+dims.reduce((a,b)=>a+b)/10)
+ return {dims,age,label:['Explorer|探索者','Free Spirit|自由灵魂','Balancer|平衡者','Curator|生活品鉴家','Steady Navigator|沉稳领航者'][Math.min(4,Math.floor((age-20)/8))]}
+ }
+ const code=dims.map((d,k)=>d===50?'X':(d>50?'SILP':'RCVF')[k]).join('')
+ return {dims,code,label:registry[code]||'Mixed profile|混合型'}
+}
+function readReport(i,r){
  const tr=x=>x.split('|')[zh?1:0]
  const pages=[],add=(heading,body)=>pages.push([tr(heading),body])
- const subtitle=sample?t('Fixed example · unrelated to your answers','固定示例 · 与回答无关'):t('Sandbox result · draft 1','沙盒结果 · 草案 1')
+
  const labels=t(i===0?['Reflective / Social','Concrete / Imaginative','Values / Logical','Flexible / Planned']:['Spontaneous / Routine','Exploration / Familiarity','Lively / Unhurried','Experiment / Deliberate'],i===0?['内省 / 社交','具体 / 想象','价值 / 逻辑','灵活 / 计划']:['随性 / 规律','探索 / 熟悉','活跃 / 从容','尝试 / 深思'])
  const chart=()=>r.dims.map((d,k)=>'<div class="measure">'+labels[k]+' · '+Number(d.toFixed(2))+' / 100<progress value="'+d+'" max="100"></progress></div>').join('')
  const note=t('Each bar runs from the first preference to the second. A midpoint leaves both options open.','每条刻度从第一种偏好指向第二种。中点表示两者兼有。')
@@ -52,23 +49,88 @@ function readReport(i,r,sample){
  add('Communication|沟通',t('Ask whether the other person wants advice or simply a listener. Switch roles after five minutes.','询问对方是想听建议，还是只需要倾听。五分钟后交换角色。'))
  add('Try together|一起尝试',t(['Plan a date with one familiar stop and one surprise.','Take turns choosing a place to spend an afternoon.','Choose a small shared task and agree who will do what.'],['安排一次约会，去一个熟悉的地方，再加一个惊喜。','轮流选择共度下午的地方。','选择一个共同任务并商量分工。'])[r.context])
  }else{
- pages.push([(i===0?r.code:r.age)+' · '+tr(r.label),i===0?t('A draft profile of four preferences. X indicates an exact midpoint.','四种偏好的草案。X 表示正好位于中点。'):t('Symbolic lifestyle age. This number does not measure maturity or biological age.','象征性生活年龄，不衡量成熟度或生理年龄。')])
+ pages.push([(i===0?r.code:r.age)+' · '+tr(r.label),i===0?t('A profile of four preferences. X indicates an exact midpoint.','四种偏好。X 表示正好位于中点。'):t('Symbolic lifestyle age. This number does not measure maturity or biological age.','象征性生活年龄，不衡量成熟度或生理年龄。')])
+ const advice=insights(i,r)
  const tendencies=r.dims.map((d,k)=>d===50?t('Balanced','平衡'):labels[k].split(' / ')[Number(d>50)])
- add('Your overview|概览',tendencies.join(' · ')+'<p>'+t('Pick one preference. When do you find the opposite approach useful?','选择一种偏好。什么时候相反的方式更有帮助？')+'</p>')
+ add('Your overview|概览',tendencies.join(' · ')+advice[0]+'<p>'+t('Pick one preference. When do you find the opposite approach useful?','选择一种偏好。什么时候相反的方式更有帮助？')+'</p>')
  add('Four dimensions|四个维度',chart()+note)
  if(i===0){
- add('Information style|信息风格',tendencies[1]+' · '+t('Describe an idea using one concrete example, then explain the wider pattern. Which came more easily?','先举例描述一个想法，再解释整体规律。哪种方式更自然？'))
- add('Strengths and growth|优势与成长',t('Try a different way of planning for one day. Notice which parts save effort and which add friction.','尝试一天不同的计划方式。留意哪些环节更省力，哪些增加阻力。'))
- add('Communication|沟通',t('Before a conversation, write down a question. Afterwards, note whether speaking or listening clarified your view.','谈话前写下一个问题。事后记录是表达还是倾听让思路更清晰。'))
+ add('Information style|信息风格',advice[1]+tendencies[1]+' · '+t('Describe an idea using one concrete example, then explain the wider pattern. Which came more easily?','先举例描述一个想法，再解释整体规律。哪种方式更自然？'))
+ add('Strengths and growth|优势与成长',advice[3]+t('Try a different way of planning for one day. Notice which parts save effort and which add friction.','尝试一天不同的计划方式。留意哪些环节更省力，哪些增加阻力。'))
+ add('Communication|沟通',advice[2]+t('Before a conversation, write down a question. Afterwards, note whether speaking or listening clarified your view.','谈话前写下一个问题。事后记录是表达还是倾听让思路更清晰。'))
  add('Relationships|人际关系',t('Compare how you each prefer to recharge. Plan one shared activity with room for individual time.','比较彼此恢复精力的方式。在共同活动中也留出个人时间。'))
  add('Work and learning|工作与学习',t('Learn one skill from a worked example and another from a general rule. Compare what you remember tomorrow.','分别通过实例和一般原理学习技能。明天比较记住了什么。'))
  add('Practice|练习',t('For a week, record one choice each day. Which decisions followed a rule, and which depended on personal values?','连续一周每天记录一个选择。哪些决定遵循规则，哪些取决于个人价值观？'))
  }else{
- add('Everyday preferences|日常偏好',tendencies[2]+' · '+t('Recall your last free morning. What made the pace feel right for you?','回想最近一个空闲的早晨。怎样的节奏让你感觉舒服？'))
- add('An experiment|小实验',t('Set aside twenty minutes for something unfamiliar. Then return to a favourite activity. Which left you more refreshed?','花二十分钟尝试陌生的事，再回到喜欢的活动。哪一种让你更有精神？'))
+ add('Everyday preferences|日常偏好',advice[1]+advice[2]+tendencies[2]+' · '+t('Recall your last free morning. What made the pace feel right for you?','回想最近一个空闲的早晨。怎样的节奏让你感觉舒服？'))
+ add('An experiment|小实验',advice[3]+t('Set aside twenty minutes for something unfamiliar. Then return to a favourite activity. Which left you more refreshed?','花二十分钟尝试陌生的事，再回到喜欢的活动。哪一种让你更有精神？'))
  }}
- add('Method and limits|方法与局限',t(['48 draft statements across four dimensions. Scores from 45 to 55 are tentative. These are scale positions, not population rankings.','The symbolic index combines element, sign distance and modality. Conventional dates are approximate. Astrology has no validated predictive power.','24 preference statements contribute to four equally weighted dimensions. The 20–60 scale is an entertainment device.'],['48条草案陈述涵盖四个维度。45至55分的倾向尚不明确。分数是量表位置，不是人群排名。','象征性指数结合元素、星座距离和模式。常规日期为近似值。占星预测未经科学验证。','24条偏好陈述组成四个等权维度。20至60的刻度仅供娱乐。'])[i])
- show(names()[i],'<p>'+subtitle+'</p>'+btn(t('Print / Save as PDF','打印或保存为 PDF'),'window.print()')+pages.map(([h,b],k)=>'<div class="sheet"><small>InnerDNA · DEMO · '+(k+1)+' / '+pages.length+'</small><h3>'+h+'</h3><div>'+b+'</div><p class="note">'+subtitle+'</p></div>').join('')+summary(i)+btn(t('My reports','我的报告'),'library()'))
- modal.classList.add('reading')
+ add('Method and limits|方法与局限',t(['48 statements across four dimensions. Scores from 45 to 55 are tentative. These are scale positions, not population rankings.','The symbolic index combines element, sign distance and modality. Conventional dates are approximate. Astrology has no validated predictive power.','24 preference statements contribute to four equally weighted dimensions. The 20–60 scale is an entertainment device.'],['48条陈述涵盖四个维度。45至55分的倾向尚不明确。分数是量表位置，不是人群排名。','象征性指数结合元素、星座距离和模式。常规日期为近似值。占星预测未经科学验证。','24条偏好陈述组成四个等权维度。20至60的刻度仅供娱乐。'])[i])
+ show(names()[i],'<div class="actions"><button class="primary" onclick="window.print()">'+t('Save as PDF','保存为 PDF')+'</button><button onclick="restart('+i+')">'+t('Take again','重新测试')+'</button></div>'+pages.map(([h,b],k)=>'<section class="sheet"><small>InnerDNA · '+names()[i]+' · '+(k+1)+' / '+pages.length+'</small><h2>'+h+'</h2><div>'+b+'</div></section>').join(''))
 }
-
+const $=id=>document.getElementById(id),box=$('dialog')
+let zh=false,current=0,pos=[0,0,0],results=[],editing=false
+const t=(a,b)=>zh?b:a,names=()=>t(['Personality','Zodiac compatibility','Mental age'],['人格测试','星座配对','心理年龄'])
+function show(title,html){
+ $('inside').innerHTML='<h2 id="heading">'+title+'</h2>'+html
+ box.setAttribute('aria-labelledby','heading')
+ if(!box.open)box.showModal()
+ box.scrollTop=0
+}
+function translatePage(){zh=!zh;render()}
+function selectTest(i){current=i;editing=responses[i].length===sizes[i]&&pos[i]<sizes[i];render();window.scrollTo(0,0)}
+function render(){
+ const i=current
+ document.documentElement.lang=zh?'zh-CN':'en'
+ $('lang').textContent=t('简中','English')
+ $('saved').textContent=t('My results','我的结果')
+ $('nav').innerHTML=names().map((n,k)=>'<button aria-pressed="'+(k===i)+'" onclick="selectTest('+k+')">'+n+'</button>').join('')
+ const title=t(['Free personality test','Zodiac compatibility','Mental age test'],['免费人格测试','星座配对','心理年龄测试'])[i]
+ document.title=title+' · InnerDNA'
+ $('hero').innerHTML='<h1>'+title+'</h1><p>'+t(['See how you recharge, think, decide and plan.','Explore the connection between two star signs.','What do your everyday preferences say about you?'],['了解你如何恢复精力、思考、决策与计划。','探索两个星座之间的联系。','日常偏好反映了怎样的你？'])[i]+'</p><div class="facts">'+t(['48 questions','Two signs','24 questions'],['48 道题','两个星座','24 道题'])[i]+'<i></i>'+t(['~ 8 min','~ 1 min','~ 4 min'],['约 8 分钟','约 1 分钟','约 4 分钟'])[i]+'<i></i>'+t('Free results','免费结果')+'</div>'
+ $('foot').innerHTML='<span>InnerDNA · 18+</span><span>'+t('For self-reflection and entertainment','仅供自我探索与娱乐')+'</span><button onclick="privacy()">'+t('Privacy','隐私')+'</button>'
+ paint()
+}
+function paint(){
+ const i=current,j=pos[i],n=sizes[i],a=responses[i]
+ if(results[i]){$('test').innerHTML='<h2>'+t('Your results are ready','你的结果已生成')+'</h2><button class="primary" onclick="readReport(current,results[current])">'+t('View results','查看结果')+'</button> <button onclick="restart(current)">'+t('Take again','重新测试')+'</button>';return}
+ if(j===n){
+ $('test').innerHTML='<h2>'+t('Ready to see your results?','准备好查看结果了吗？')+'</h2><button class="primary" onclick="finish()">'+t('See my results','查看我的结果')+' →</button><details><summary>'+t('Review answers','检查回答')+'</summary>'+a.map((v,k)=>'<button class="review" onclick="edit('+k+')">'+words(i,k)[0]+'<b>'+words(i,k)[v+1]+' ✎</b></button>').join('')+'</details>';return}
+ const [q,...choices]=words(i,j)
+ const zodiac=i===1
+ const options=choices.map((c,k)=>'<button class="answer" aria-pressed="'+(a[j]===k)+'" aria-label="'+c+'" title="'+c+'" onclick="choose('+k+')">'+(zodiac?(j<2?glyph[k]+' ':'')+c:'<span></span>')+'</button>').join('')
+ $('test').innerHTML='<div class="progress"><div><div style="width:'+100*j/n+'%"></div></div><b>'+ (j+1)+' / '+n+'</b></div><h2 tabindex="-1" id="question">'+q+'</h2>'+(zodiac?'<div class="signs">'+options+'</div>'+(j<2?lookup():''):'<div class="scale" role="group" aria-labelledby="question"><strong>'+t('Disagree','不同意')+'</strong>'+options+'<strong>'+t('Agree','同意')+'</strong></div><p class="hint">'+t('Larger circles mean stronger opinions. The middle is neutral.','圆圈越大，态度越强烈。中间表示中立。')+'</p>')+'<div class="controls"><button '+(j?'':'disabled')+' onclick="back()">← '+t('Back','上一步')+'</button><button onclick="instructions()">'+t('How it works','使用指南')+' ⓘ</button></div>'
+}
+function choose(k){
+ let i=current
+ responses[i][pos[i]]=k
+ pos[i]=editing?sizes[i]:pos[i]+1;editing=false;paint()
+ $('question')?.focus({preventScroll:true})
+}
+function back(){if(pos[current]>0){pos[current]--;editing=responses[current].length===sizes[current];paint()}}
+function edit(k){editing=true;pos[current]=k;paint();$('test').scrollIntoView()}
+function finish(){
+ const i=current
+ results[i]=score(i,responses[i].map(v=>i===1?v:v+1))
+ paint();readReport(i,results[i])
+}
+function restart(i){box.close();responses[i]=[];pos[i]=0;results[i]=null;selectTest(i)}
+function library(){show(t('My results','我的结果'),'<p>'+t('Results stay in this tab until you reload or close it. Save a PDF to keep a copy.','结果将在刷新或关闭页面时清除。请保存 PDF 以便日后查看。')+'</p>'+names().map((n,i)=>'<button class="review" onclick="box.close();'+(results[i]?'readReport('+i+',results['+i+'])':'selectTest('+i+')')+'">'+n+'<b>'+(results[i]?t('View','查看'):pos[i]?t('Resume','继续'):t('Start','开始'))+' →</b></button>').join(''))}
+function privacy(){show(t('Privacy','隐私'),'<p>'+t('Answers and scores are processed in this tab. Refresh to clear them. We use no analytics or account cookies. GitHub Pages serves the files and may log your IP address.','答案和分数仅在此页面中处理。刷新即可清除。我们不使用分析工具或账户 Cookie。GitHub Pages 提供托管并可能记录 IP 地址。')+'</p>')}
+function instructions(){show(t('How it works','使用指南'),'<p>'+t('For adults aged 18 and over. Choose a response to advance. On the five-point scale, the largest circles mean strongly disagree and strongly agree. The centre is neutral. Use Back or review your choices at the end.','适合年满18岁的成人。选择后自动进入下一题。最大的圆圈分别表示非常不同意和非常同意，中间为中立。可返回或在最后检查。')+'</p><p>'+t('Your answers determine your report. These activities are for reflection and entertainment. They do not measure clinical traits, intelligence or biological age.','根据你的回答生成报告，仅供反思与娱乐，不衡量临床特征、智力或生理年龄。')+'</p>')}
+function lookup(){return '<details><summary>'+t('Find a sign by birthday','按生日查询星座')+'</summary><p>'+t('Approximate dates. Select the matching sign above.','日期为近似值。请在上方选择对应星座。')+'</p><input type="number" aria-label="Month" id="mon" placeholder="'+t('Month','月')+'" oninput="suggest()"><input type="number" aria-label="Day" id="day" placeholder="'+t('Day','日')+'" oninput="suggest()"><output id="out"></output></details>'}
+function suggest(){$('out').textContent=signs()[signAt(+$('mon').value-1,+$('day').value)]||t('Check date','检查日期')}
+render()
+function insights(i,r){
+ const traits=i===0?[
+ ['You may find quiet time restorative after a busy day. Try leaving a little space between commitments.','忙碌后，独处可能更让你恢复精力。试着在不同安排之间留点空闲。','Your answers suggest that conversation gives you energy. Try talking through a new idea with a friend.','与人交流可能让你更有活力。试着和朋友谈谈新想法。'],
+ ['Concrete examples may help you learn. Start with a worked example before exploring the theory.','实例可能更有助于你学习。先看一个完整示例，再了解原理。','You lean toward patterns and possibilities. Sketch the big picture before choosing one detail to test.','你偏好联系与可能性。先画出全貌，再选一个细节验证。'],
+ ['You tend to weigh personal meaning and individual circumstances. Name the value behind your next choice.','你倾向于考虑个人意义与具体情况。试着说出下一个选择背后的价值观。','Consistent criteria appear important to you. Before making a choice, compare each option against the same two priorities.','你重视一致的标准。做决定前，用同样的两个优先条件比较各个选择。'],
+ ['You prefer room to adapt. A flexible block of time may suit you better than a tightly scheduled day.','你喜欢保留调整空间。灵活的时段可能比满满的日程更适合你。','You lean toward structure. A clear first milestone may help you get a new project moving.','你偏好有条理的安排。明确第一个阶段目标可能有助于启动新项目。']
+ ]:[
+ ['Open time seems to appeal to you. Leave part of a free day unplanned.','你喜欢灵活的时间。休息日可以留一段空白。','You favour routine. Build a small ritual around a part of your day you enjoy.','你喜欢规律。试着为喜欢的日常活动建立一个小仪式。'],
+ ['Unfamiliar experiences draw you in. Try a new route on your next walk.','新鲜体验会吸引你。下次散步可以换条路线。','Familiar experiences bring you comfort. Revisit a favourite place and notice one new detail.','熟悉的体验让你自在。重访喜欢的地方，留意一个新细节。'],
+ ['You enjoy a lively pace. Try a short sequence of different activities.','你享受明快的节奏。可以尝试几项不同的短活动。','An unhurried pace suits you. Protect a stretch of uninterrupted time for a favourite activity.','从容的节奏更适合你。为喜欢的事留一段不受打扰的时间。'],
+ ['You enjoy learning by trying. Start with a small experiment.','你喜欢边做边学。可以从一次小尝试开始。','You tend to compare before choosing. Give yourself a short window to explore the options.','你倾向于先比较再选择。留一点时间探索不同选项。']]
+ return r.dims.map((d,k)=>'<p>'+(Math.abs(d-50)<=5?t('Your answers are close to the middle here. The situation may shape which approach you choose.','你的回答接近中点。具体情境可能会影响你的选择。'):traits[k][(d>50?2:0)+Number(zh)])+'</p>')
+}
