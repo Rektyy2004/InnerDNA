@@ -6,31 +6,6 @@ function words(i,j){
  return [banks[i][j][zh?1:0],...t(['Strongly disagree','Disagree','Neutral','Agree','Strongly agree'],['非常不同意','不同意','中立','同意','非常同意'])]
 }
 function signAt(m,d){return Number.isInteger(m)&&m>=0&&m<12&&Number.isInteger(d)&&d>0&&d<=[31,29,31,30,31,30,31,31,30,31,30,31][m]?(m+9+Number(d>=[20,19,21,20,21,21,23,23,23,23,22,22][m]))%12:-1}
-const registry={
- RILP:'Architect|建筑师',RILF:'Inventor|发明家',SILP:'Director|指导者',SILF:'Innovator|创新者',
- RIVP:'Visionary|远见者',RIVF:'Dreamer|梦想家',SIVP:'Mentor|导师',SIVF:'Inspirer|启发者',
- RCLP:'Analyst|分析者',RCVP:'Guardian|守护者',SCLP:'Organiser|组织者',SCVP:'Supporter|支持者',
- RCLF:'Craftsman|工匠',RCVF:'Artist|艺术家',SCLF:'Adventurer|冒险家',SCVF:'Entertainer|表演者'}
-function valid(i,x){
- return Array.isArray(x)&&x.length===[48,3,24][i]&&x.every((v,j)=>Number.isInteger(v)&&(i===1?v>=0&&v<(j<2?12:3):v>=1&&v<=5))
-}
-function score(i,x){
- if(!valid(i,x))throw Error('Invalid input')
- if(i===1){
- const [a,b,context]=x,d=Math.min(Math.abs(a-b),12-Math.abs(a-b))
- const e=[[90,55,95,50],[55,90,60,95],[95,60,90,55],[50,95,55,90]][a%4][b%4]
- const m=[[65,85,85],[85,65,80],[85,80,75]][a%3][b%3]
- return {a,b,context,d,pair:[a,b].sort((a,b)=>a-b).join('-'),index:Math.round((50*e+35*[85,65,90,50,95,55,70][d]+15*m)/100)}
- }
- const n=x.length/4
- const dims=Array.from({length:4},(_,j)=>(x.slice(j*n,j*n+n).reduce((s,v,k)=>s+(k%2?6-v:v),0)-n)*100/(4*n))
- if(i===2){
- const age=Math.round(20+dims.reduce((a,b)=>a+b)/10)
- return {dims,age,label:['Explorer|探索者','Free Spirit|自由灵魂','Balancer|平衡者','Curator|生活品鉴家','Steady Navigator|沉稳领航者'][Math.min(4,Math.floor((age-20)/8))]}
- }
- const code=dims.map((d,k)=>d===50?'X':(d>50?'SILP':'RCVF')[k]).join('')
- return {dims,code,label:registry[code]||'Mixed profile|混合型'}
-}
 function readReport(i,r){
  const tr=x=>x.split('|')[zh?1:0]
  const pages=[],add=(heading,body)=>pages.push([tr(heading),body])
@@ -85,17 +60,18 @@ function render(){
  $('lang').textContent=t('简中','English')
  $('saved').textContent=t('My results','我的结果')
  $('nav').innerHTML=names().map((n,k)=>'<button aria-pressed="'+(k===i)+'" onclick="selectTest('+k+')">'+n+'</button>').join('')
- const title=t(['Free personality test','Zodiac compatibility','Mental age test'],['免费人格测试','星座配对','心理年龄测试'])[i]
+ const title=t(['Personality test','Zodiac compatibility','Mental age test'],['人格测试','星座配对','心理年龄测试'])[i]
  document.title=title+' · InnerDNA'
- $('hero').innerHTML='<h1>'+title+'</h1><p>'+t(['See how you recharge, think, decide and plan.','Explore the connection between two star signs.','What do your everyday preferences say about you?'],['了解你如何恢复精力、思考、决策与计划。','探索两个星座之间的联系。','日常偏好反映了怎样的你？'])[i]+'</p><div class="facts">'+t(['48 questions','Two signs','24 questions'],['48 道题','两个星座','24 道题'])[i]+'<i></i>'+t(['~ 8 min','~ 1 min','~ 4 min'],['约 8 分钟','约 1 分钟','约 4 分钟'])[i]+'<i></i>'+t('Free results','免费结果')+'</div>'
+ $('hero').innerHTML='<h1>'+title+'</h1><p>'+t(['See how you recharge, think, decide and plan.','Explore the connection between two star signs.','What do your everyday preferences say about you?'],['了解你如何恢复精力、思考、决策与计划。','探索两个星座之间的联系。','日常偏好反映了怎样的你？'])[i]+'</p><div class="facts">'+t(['48 questions','Two signs','24 questions'],['48 道题','两个星座','24 道题'])[i]+'<i></i>'+t(['~ 8 min','~ 1 min','~ 4 min'],['约 8 分钟','约 1 分钟','约 4 分钟'])[i]+'<i></i>'+prices[i]+' · '+t('one-time report','一次性报告')+'</div><p style="font-size:14px">'+t('All three reports · €8.99 one time','三份报告组合 · 一次性 €8.99')+'</p>'
  $('foot').innerHTML='<span>InnerDNA · 18+</span><span>'+t('For self-reflection and entertainment','仅供自我探索与娱乐')+'</span><button onclick="privacy()">'+t('Privacy','隐私')+'</button>'
  paint()
 }
 function paint(){
  const i=current,j=pos[i],n=sizes[i],a=responses[i]
+ if(!available){$('test').innerHTML='<h2>'+t('Paid reports open soon','付费报告即将开放')+'</h2><p>'+t('Checkout is currently unavailable.','付款暂未开放。')+'</p>';return}
  if(results[i]){$('test').innerHTML='<h2>'+t('Your results are ready','你的结果已生成')+'</h2><button class="primary" onclick="readReport(current,results[current])">'+t('View results','查看结果')+'</button> <button onclick="restart(current)">'+t('Take again','重新测试')+'</button>';return}
  if(j===n){
- $('test').innerHTML='<h2>'+t('Ready to see your results?','准备好查看结果了吗？')+'</h2><button class="primary" onclick="finish()">'+t('See my results','查看我的结果')+' →</button><details><summary>'+t('Review answers','检查回答')+'</summary>'+a.map((v,k)=>'<button class="review" onclick="edit('+k+')">'+words(i,k)[0]+'<b>'+words(i,k)[v+1]+' ✎</b></button>').join('')+'</details>';return}
+ $('test').innerHTML='<h2>'+t('Ready to see your results?','准备好查看结果了吗？')+'</h2><button class="primary" onclick="finish()">'+t('Unlock my report','解锁报告')+' · '+prices[i]+' →</button><button class="review" onclick="bundle()">'+t('Discovery Bundle · All three reports','探索组合 · 三份报告')+' €8.99</button><details><summary>'+t('Review answers','检查回答')+'</summary>'+a.map((v,k)=>'<button class="review" onclick="edit('+k+')">'+words(i,k)[0]+'<b>'+words(i,k)[v+1]+' ✎</b></button>').join('')+'</details>';return}
  const [q,...choices]=words(i,j)
  const zodiac=i===1
  const options=choices.map((c,k)=>'<button class="answer" aria-pressed="'+(a[j]===k)+'" aria-label="'+c+'" title="'+c+'" onclick="choose('+k+')">'+(zodiac?(j<2?glyph[k]+' ':'')+c:'<span></span>')+'</button>').join('')
@@ -109,18 +85,64 @@ function choose(k){
 }
 function back(){if(pos[current]>0){pos[current]--;editing=responses[current].length===sizes[current];paint()}}
 function edit(k){editing=true;pos[current]=k;paint();$('test').scrollIntoView()}
-function finish(){
- const i=current
- results[i]=score(i,responses[i].map(v=>i===1?v:v+1))
- paint();readReport(i,results[i])
+const prices=['€4.99','€3.99','€2.99']
+let available=false, busy=false
+const orderKey='innerdna-payments-v1'
+function orders(){return JSON.parse(localStorage.getItem(orderKey)||'[]')}
+function save(order){localStorage.setItem(orderKey,JSON.stringify([...orders().filter(o=>o.token!==order.token),order]))}
+function bundle(){
+ const missing=sizes.findIndex((length,i)=>responses[i].length!==length)
+ if(missing<0)return finish(3)
+ show(t('Discovery Bundle','探索组合'),'<p>'+t('Complete all three tests before the single €8.99 payment.','完成三个测试后一次支付 €8.99。')+'</p><button class="primary" onclick="box.close();selectTest('+missing+')">'+names()[missing]+' →</button>')
+}
+async function call(body){
+ const res=await fetch('./api/payment',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)})
+ if(!res.ok)throw Error('Payment service unavailable')
+ return res.json()
+}
+async function finish(product=current){
+ if(busy)return
+ busy=true
+ try{
+ const inputs=(product===3?[0,1,2]:[product]).map(i=>responses[i].map(v=>i===1?v:v+1))
+ const existing=orders().find(o=>o.product===product&&JSON.stringify(o.inputs)===JSON.stringify(inputs)&&!o.expired)
+ const order=existing||{product,inputs,token:crypto.randomUUID()}
+ save(order)
+ if(order.session){const status=await recover(order);if(status==='paid')return;if(status==='expired'){order.expired=true;save(order);busy=false;return finish(product)}}
+ const data=await call({action:'checkout',...order})
+ order.session=data.session;save(order);location.assign(data.url)
+ }catch{show(t('Checkout unavailable','付款暂不可用'),t('Please try again.','请稍后再试。'))}finally{busy=false}
+}
+async function recover(order){
+ const data=await call({action:'report',...order})
+ if(data.status==='paid'){
+ data.reports.forEach(({item,result})=>results[item]=result)
+ current=data.reports[0].item;render();readReport(current,results[current])
+ }
+ return data.status
+}
+async function openOrder(index){
+ try{const order=orders()[index];const state=await recover(order);if(state==='pending'){show(t('Payment pending','等待付款'),'<button class="primary" onclick="resumeOrder('+index+')">'+t('Return to checkout','继续付款')+'</button>');return}if(state!=='paid')show(t('Payment status','付款状态'),state==='expired'?t('Checkout expired.','结账已过期。'):t('Awaiting payment confirmation.','正在等待付款确认。'))}
+ catch{show(t('Please try again','请重试'),t('Your payment could not be verified.','暂时无法验证付款。'))}
+}
+async function resumeOrder(index){
+ const order=orders()[index]
+ const items=order.product===3?[0,1,2]:[order.product]
+ items.forEach((item,k)=>{responses[item]=order.inputs[k].map(v=>item===1?v:v-1);pos[item]=sizes[item]})
+ await finish(order.product)
 }
 function restart(i){box.close();responses[i]=[];pos[i]=0;results[i]=null;selectTest(i)}
-function library(){show(t('My results','我的结果'),'<p>'+t('Results stay in this tab until you reload or close it. Save a PDF to keep a copy.','结果将在刷新或关闭页面时清除。请保存 PDF 以便日后查看。')+'</p>'+names().map((n,i)=>'<button class="review" onclick="box.close();'+(results[i]?'readReport('+i+',results['+i+'])':'selectTest('+i+')')+'">'+n+'<b>'+(results[i]?t('View','查看'):pos[i]?t('Resume','继续'):t('Start','开始'))+' →</b></button>').join(''))}
-function privacy(){show(t('Privacy','隐私'),'<p>'+t('Answers and scores are processed in this tab. Refresh to clear them. We use no analytics or account cookies. GitHub Pages serves the files and may log your IP address.','答案和分数仅在此页面中处理。刷新即可清除。我们不使用分析工具或账户 Cookie。GitHub Pages 提供托管并可能记录 IP 地址。')+'</p>')}
+function library(){const list=orders();show(t('My reports','我的报告'),'<p>'+t('Purchases from this browser appear here. Keep this browser data to reopen your reports and save a PDF for your records.','购买记录保存在此浏览器。请保留浏览器数据，并保存 PDF 备份。')+'</p>'+list.map((o,k)=>o.session?'<button class="review" onclick="openOrder('+k+')">'+(o.product===3?t('Discovery Bundle','探索组合'):names()[o.product])+' →</button>':'').join(''))}
+function privacy(){show(t('Privacy','隐私'),t('This browser stores your answers and purchase reference for report retrieval. The server verifies payment with Stripe before scoring. Stripe handles card details. Clearing browser data removes your local access reference.','浏览器保存回答及订单凭证。服务器通过 Stripe 验证付款后评分。银行卡资料由 Stripe 处理。清除浏览器数据将移除本地访问凭证。'))}
 function instructions(){show(t('How it works','使用指南'),'<p>'+t('For adults aged 18 and over. Choose a response to advance. On the five-point scale, the largest circles mean strongly disagree and strongly agree. The centre is neutral. Use Back or review your choices at the end.','适合年满18岁的成人。选择后自动进入下一题。最大的圆圈分别表示非常不同意和非常同意，中间为中立。可返回或在最后检查。')+'</p><p>'+t('Your answers determine your report. These activities are for reflection and entertainment. They do not measure clinical traits, intelligence or biological age.','根据你的回答生成报告，仅供反思与娱乐，不衡量临床特征、智力或生理年龄。')+'</p>')}
 function lookup(){return '<details><summary>'+t('Find a sign by birthday','按生日查询星座')+'</summary><p>'+t('Approximate dates. Select the matching sign above.','日期为近似值。请在上方选择对应星座。')+'</p><input type="number" aria-label="Month" id="mon" placeholder="'+t('Month','月')+'" oninput="suggest()"><input type="number" aria-label="Day" id="day" placeholder="'+t('Day','日')+'" oninput="suggest()"><output id="out"></output></details>'}
 function suggest(){$('out').textContent=signs()[signAt(+$('mon').value-1,+$('day').value)]||t('Check date','检查日期')}
 render()
+fetch('./api/payment',{cache:'no-store'}).then(r=>r.json()).then(async data=>{
+ available=data.available===true;paint()
+ const session=new URLSearchParams(location.search).get('payment')
+ if(session){history.replaceState(null,'',location.pathname);const k=orders().findIndex(o=>o.session===session);if(k>=0)await openOrder(k)}
+}).catch(()=>{})
 function insights(i,r){
  const traits=i===0?[
  ['You may find quiet time restorative after a busy day. Try leaving a little space between commitments.','忙碌后，独处可能更让你恢复精力。试着在不同安排之间留点空闲。','Your answers suggest that conversation gives you energy. Try talking through a new idea with a friend.','与人交流可能让你更有活力。试着和朋友谈谈新想法。'],
